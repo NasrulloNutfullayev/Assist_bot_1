@@ -1,0 +1,4 @@
+SELECT * FROM users;
+SELECT * FROM Tables;
+SELECT * FROM Answers;
+-- DROP TABLE IF EXISTS Tables;
